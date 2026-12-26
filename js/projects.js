@@ -1,0 +1,63 @@
+// Categorías: 1 backend, 2 frontend, 3 móvil. Cada enlace puede ser una URL o una ruta del repositorio.
+const projects = [
+  {
+    cat: 1,
+    title: "Minimarket Plus",
+    repo: "Minimarket_Plus_EFT",
+    tags: ["Java", "Spring Boot", "JWT"],
+    es: "Ventas e inventario por sucursal",
+    en: "Sales and inventory by branch",
+    body: "¿Qué ocurre si dos cajas venden la última unidad al mismo tiempo? Para comprobarlo, preparé una prueba que inicia dos ventas simultáneas. Solo una debe completarse y el stock final debe quedar en cero.",
+    english:
+      "What happens when two registers try to sell the last item at once? My integration test starts two concurrent sales. Only one should succeed and the final stock should be zero.",
+    icon: "M3 4h18l-2 7a4 4 0 0 1-7-1 4 4 0 0 1-7 1L3 4ZM5 12v8h14v-8M10 20v-5h4v5",
+    url: "blob/main/src/test/java/com/minimarket/service/impl/VentaAggregateIntegrationTest.java",
+    cta: "Ver prueba",
+    englishCTA: "View test",
+  },
+  {
+    cat: 2,
+    title: "FIT TRACK",
+    repo: "fitness_front",
+    tags: ["React", "GraphQL", "Cypress"],
+    es: "Rutinas de entrenamiento y progreso personal",
+    en: "Workouts and activity tracking",
+    body: "El listado carga los datos básicos por REST y cada rutina consulta sus ejercicios mediante GraphQL. Ambos servicios están simulados con MSW. Al completar una rutina, el historial se guarda en el navegador.",
+    english:
+      "The list loads basic workout data over REST and each routine fetches exercises with GraphQL. MSW simulates both services. Completed workouts stay in the browser after a refresh.",
+    icon: "M2 12h5L10 4l4 16 3-8h5",
+    url: "https://poblo-13.github.io/fitness_front/",
+    cta: "Probar la demo",
+    englishCTA: "Try demo",
+  },
+  {
+    cat: 1,
+    title: "Banco XYZ",
+    repo: "Banco-XYZ",
+    tags: ["Java", "Kafka", "Docker"],
+    es: "Microservicios para operaciones bancarias",
+    en: "Banking microservices",
+    body: "Seguí el recorrido de un retiro desde el cajero hasta el servicio de auditoría. El sistema publica el evento en Kafka después de que MySQL confirma la transacción. Así se evita registrar como exitoso un retiro que se revirtió.",
+    english:
+      "I traced a withdrawal from the ATM to the audit service. The system publishes an event to Kafka after MySQL commits the transaction. This avoids reporting a rolled-back withdrawal as successful.",
+    icon: "M2 9l10-6 10 6H2ZM5 12v6m7-6v6m7-6v6M2 21h20",
+    url: "blob/main/DIAGRAMA_ARQUITECTURA.md",
+    cta: "Ver arquitectura",
+    englishCTA: "View architecture",
+  },
+  {
+    cat: 3,
+    title: "Pizzería",
+    repo: "App_Moviles",
+    tags: ["Kotlin", "Room", "Jetpack Compose"],
+    es: "Pedidos y reparto en Android",
+    en: "Android order and delivery management",
+    body: "El administrador registra el pedido y asigna un repartidor antes del despacho. Usé transacciones de Room para guardar cada cambio de estado junto con su historial. El cliente puede consultar el recorrido desde su cuenta vinculada en la misma instalación.",
+    english:
+      "The administrator creates an order and assigns a driver before dispatch. I used Room transactions to save each new status together with its history. Customers can track their orders from a linked account on the same installation.",
+    icon: "M5 4q7-4 14 0L12 22 5 4Zm2 4q5-3 10 0m-6 3h.1m2 4h.1",
+    url: "tree/main/Semana9",
+    cta: "Ver versión final",
+    englishCTA: "View final version",
+  },
+];
